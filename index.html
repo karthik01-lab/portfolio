@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Guduru Karthik - Full Stack Developer specializing in modern web technologies, blockchain development, and creating innovative digital solutions.">
+    <meta name="keywords" content="Full Stack Developer, Web Developer, React.js, Node.js, Blockchain Developer, Portfolio">
+    <meta name="author" content="Guduru Karthik">
+    <title>Guduru Karthik - Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Advanced Tech Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-container">
+            <div class="tech-loader">
+                <div class="circuit-board">
+                    <div class="cpu-core"></div>
+                </div>
+                <div class="binary-rain">
+                    <div class="binary-stream" style="left: 10%; animation-duration: 3s; animation-delay: 0s;"></div>
+                    <div class="binary-stream" style="left: 25%; animation-duration: 2.5s; animation-delay: 0.5s;"></div>
+                    <div class="binary-stream" style="left: 40%; animation-duration: 3.5s; animation-delay: 1s;"></div>
+                    <div class="binary-stream" style="left: 55%; animation-duration: 2.8s; animation-delay: 1.5s;"></div>
+                    <div class="binary-stream" style="left: 70%; animation-duration: 3.2s; animation-delay: 2s;"></div>
+                    <div class="binary-stream" style="left: 85%; animation-duration: 2.7s; animation-delay: 0.8s;"></div>
+                </div>
+            </div>
+            <div class="loading-text">KARTHIK</div>
+            <div class="loading-status">Initializing Systems...</div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">&lt;Karthik/&gt;</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#connect" class="nav-link">Contact</a></li>
+                <li>
+                    <button id="themeToggle" class="theme-toggle-nav">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Section with Photo -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <div class="hero-text">
+                        <div class="typing-container">
+                            <span class="greeting">Hello World! 👋</span>
+                            <h1>I'm <span class="name-highlight">Guduru Karthik</span></h1>
+                            <div class="typing-wrapper">
+                                <span class="typing-text"></span>
+                                <span class="cursor">|</span>
+                            </div>
+                        </div>
+                        <p class="hero-description">
+                            Full-stack developer passionate about blockchain technology, AI, and creating 
+                            scalable web applications. I turn complex problems into elegant digital solutions.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn-primary">
+                                <i class="fas fa-code"></i>
+                                View My Work
+                            </a>
+                            <a href="#" id="downloadCV" class="btn-secondary">
+                                <i class="fas fa-download"></i>
+                                <span class="btn-text">Download CV</span>
+                                <div class="download-progress">
+                                    <div class="download-fill"></div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="contact-quick">
+                            <span><i class="fas fa-envelope"></i> Gudurukarthik023@gmail.com</span>
+                            <span><i class="fas fa-phone"></i> +91 9441592624</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="photo-container">
+                        <div class="photo-frame">
+                            <img src="photo.jpg" alt="Guduru Karthik - Full Stack Developer" class="profile-photo" loading="lazy" decoding="async">
+                            <div class="photo-overlay">
+                                <div class="tech-icons">
+                                    <i class="fab fa-react"></i>
+                                    <i class="fab fa-node-js"></i>
+                                    <i class="fab fa-python"></i>
+                                    <i class="fas fa-database"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floating-elements">
+                            <div class="floating-icon" style="--delay: 0s">⚡</div>
+                            <div class="floating-icon" style="--delay: 1s">🚀</div>
+                            <div class="floating-icon" style="--delay: 2s">💡</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="section-header">
+                <h2><i class="fas fa-user-circle"></i> About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm a passionate developer who loves turning ideas into reality through code. 
+                        Currently pursuing B.Tech in Information Technology with a strong focus on 
+                        modern web technologies and blockchain development.
+                    </p>
+                    <div class="education-card">
+                        <div class="edu-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="edu-details">
+                            <h3>Bachelor of Technology - Information Technology</h3>
+                            <p>DVR & Dr HS MIC College of Technology</p>
+                            <span class="cgpa">CGPA: 8.0 | 2023-2027</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">2</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Technologies</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="section-header">
+                <h2><i class="fas fa-code"></i> Tech Stack</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React.js</span>
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                            <div class="skill-level" data-level="95"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-bootstrap"></i>
+                            <span>Bootstrap</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-php"></i>
+                            <span>PHP</span>
+                            <div class="skill-level" data-level="75"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-key"></i>
+                            <span>Authentication</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Database</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>MongoDB</span>
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                            <div class="skill-level" data-level="70"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>VS Code</span>
+                            <div class="skill-level" data-level="95"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="section-header">
+                <h2><i class="fas fa-project-diagram"></i> Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card featured">
+                    <div class="project-header">
+                        <h3>AlgoVPN</h3>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <p class="project-description">Decentralized VPN service built on Algorand blockchain</p>
+                    <div class="tech-stack">
+                        <span>React.js</span>
+                        <span>Algorand</span>
+                        <span>Smart Contracts</span>
+                        <span>Electron</span>
+                    </div>
+                    <ul class="project-features">
+                        <li>End-to-end encrypted communication tunnels</li>
+                        <li>Micropayments & bandwidth tracking</li>
+                        <li>Cross-platform client application</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Aptosino</h3>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <p class="project-description">Decentralized casino on Aptos blockchain</p>
+                    <div class="tech-stack">
+                        <span>React.js</span>
+                        <span>Three.js</span>
+                        <span>Aptos</span>
+                        <span>Move</span>
+                    </div>
+                    <ul class="project-features">
+                        <li>Provably fair gaming with on-chain randomness</li>
+                        <li>Smart contract game logic</li>
+                        <li>Instant token-based payouts</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Event Management</h3>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <p class="project-description">University event management platform</p>
+                    <div class="tech-stack">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Bootstrap</span>
+                    </div>
+                    <ul class="project-features">
+                        <li>Responsive event registration system</li>
+                        <li>Admin dashboard for organizers</li>
+                        <li>Automated email confirmations</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="certifications">
+            <div class="section-header">
+                <h2><i class="fas fa-certificate"></i> Certifications</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Full Stack Web Development</h3>
+                    <p>Udemy • 2025</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>Blockchain Development Fundamentals</h3>
+                    <p>Rise in • 2025</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="connect" class="connect">
+            <div class="section-header">
+                <h2><i class="fas fa-handshake"></i> Let's Connect</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="connect-content">
+                <p>Ready to collaborate on exciting projects? Let's build something amazing together!</p>
+                <div class="connect-grid">
+                    <div class="connect-item">
+                        <div class="connect-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>Gudurukarthik023@gmail.com</p>
+                        <a href="mailto:Gudurukarthik023@gmail.com" class="connect-btn">Send Message</a>
+                    </div>
+                    <div class="connect-item">
+                        <div class="connect-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>Check out my repositories</p>
+                        <a href="#" class="connect-btn">View Profile</a>
+                    </div>
+                    <div class="connect-item">
+                        <div class="connect-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>Professional networking</p>
+                        <a href="#" class="connect-btn">Connect</a>
+                    </div>
+                </div>
+                <div class="availability">
+                    <div class="status-dot"></div>
+                    <span>Available for new opportunities</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Simple Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">&lt;Karthik/&gt;</div>
+                    <p class="footer-description">
+                        Full Stack Developer passionate about creating innovative digital solutions.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Navigation</h4>
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#connect">Contact</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Connect</h4>
+                        <a href="mailto:Gudurukarthik023@gmail.com">Email</a>
+                        <a href="#" target="_blank">GitHub</a>
+                        <a href="#" target="_blank">LinkedIn</a>
+                        <a href="tel:+919441592624">Phone</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-social">
+                    <a href="#" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:Gudurukarthik023@gmail.com" class="social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+                
+                <p class="copyright">
+                    &copy; 2025 Guduru Karthik
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
